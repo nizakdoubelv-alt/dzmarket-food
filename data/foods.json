@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1",
+    "name": "Couscous Royal",
+    "description": "Traditional Algerian Couscous with tender lamb and seasonal vegetables. A royal feast for the whole family.",
+    "price": "1200 DA",
+    "category": "Traditional",
+    "city": "Sétif",
+    "sellerId": "s1",
+    "sellerName": "Fatima's Kitchen",
+    "whatsapp": "213550123456",
+    "image": "https://images.unsplash.com/photo-1541518763669-B873d6f36d91?auto=format&fit=crop&w=800&q=80",
+    "isFeatured": true
+  },
+  {
+    "id": "2",
+    "name": "Mhadjeb Spicy",
+    "description": "Authentic spicy Mhadjeb, stuffed with a savory onion and tomato mixture, cooked to perfection.",
+    "price": "150 DA",
+    "category": "Fast Food",
+    "city": "Algiers",
+    "sellerId": "s2",
+    "sellerName": "Ahmed's Street Food",
+    "whatsapp": "213660987654",
+    "image": "https://images.unsplash.com/photo-1565299624531-a38f5f697931?auto=format&fit=crop&w=800&q=80",
+    "isFeatured": true
+  },
+  {
+    "id": "3",
+    "name": "Baklawa Honey",
+    "description": "Layered phyllo pastry with chopped nuts and scented with honey and orange blossom water.",
+    "price": "800 DA",
+    "category": "Sweets",
+    "city": "Oran",
+    "sellerId": "s3",
+    "sellerName": "Sweet Delights",
+    "whatsapp": "213770112233",
+    "image": "https://images.unsplash.com/photo-1519494000757-a137aed77628?auto=format&fit=crop&w=800&q=80",
+    "isFeatured": false
+  },
+  {
+    "id": "4",
+    "name": "Traditional Mint Tea",
+    "description": "Refreshing Algerian mint tea, brewed with fresh mint leaves and a touch of sugar.",
+    "price": "200 DA",
+    "category": "Drinks",
+    "city": "Constantine",
+    "sellerId": "s4",
+    "sellerName": "Tea House",
+    "whatsapp": "213550445566",
+    "image": "https://images.unsplash.com/photo-1576092441765-778799475792?auto=format&fit=crop&w=800&q=80",
+    "isFeatured": false
+  },
+  {
+    "id": "5",
+    "name": "Tajine Lohlouh",
+    "description": "Rich and flavorful meat tajine with prunes and almonds, slow-cooked for hours.",
+    "price": "1500 DA",
+    "category": "Traditional",
+    "city": "Sétif",
+    "sellerId": "s1",
+    "sellerName": "Fatima's Kitchen",
+    "whatsapp": "213550123456",
+    "image": "https://images.unsplash.com/photo-1511690656786-97da3e69559c?auto=format&fit=crop&w=800&q=80",
+    "isFeatured": true
+  }
+]
